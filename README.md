@@ -1,39 +1,39 @@
-# Clients FTTH par cabinet et splitter
+# FTTH customers by cabinet and splitter
 
-Application web pour consulter et tenir à jour les clients FTTH, classés par cabinet et par splitter, avec leurs positions sur une carte.
+Web application to view and maintain FTTH customer records, organized by cabinet and splitter, with their locations on a map.
 
-Développée par Adel Sidi M'Hamed pour le Département Fibre Optique de RIMATEL, en Mauritanie.
+Developed by Adel Sidi M'Hamed for the Fiber Optics Department of RIMATEL, Mauritania.
 
-> **Outil interne : le code source n'est pas publié.** Les captures ont été faites avec des données fictives (clients, numéros et positions inventés).
+> **Internal tool: the source code is not published.** The screenshots were taken with fictitious data (made-up customers, phone numbers and locations). The interface is in French.
 
-## Aperçu
+## Overview
 
-![Tableau de bord des cabinets](captures/01-cabinets.png)
-*Tableau de bord : clients et splitters par cabinet, splitters au-delà de leur capacité.*
+![Cabinet dashboard](captures/01-cabinets.png)
+*Dashboard: customers and splitters per cabinet, and splitters over capacity.*
 
-![Page d'un cabinet](captures/02-cabinet.png)
-*Page d'un cabinet : occupation de chaque splitter et carte des clients.*
+![Cabinet page](captures/02-cabinet.png)
+*Cabinet page: occupancy of each splitter and map of its customers.*
 
-![Page d'un splitter](captures/03-splitter.png)
-*Page d'un splitter : client de chaque port, ports partagés par plusieurs clients en rouge.*
+![Splitter page](captures/03-splitter.png)
+*Splitter page: the customer on each port; ports shared by several customers are shown in red.*
 
-![Recherche de clients](captures/04-clients.png)
-*Recherche par référence, nom ou téléphone, filtres et export Excel.*
+![Customer search](captures/04-clients.png)
+*Search by reference, name or phone number, with filters and Excel export.*
 
-![Fiche client](captures/05-fiche-client.png)
-*Fiche client : raccordement, position et correction par un administrateur.*
+![Customer record](captures/05-fiche-client.png)
+*Customer record: connection details, location, and corrections by an administrator.*
 
-## Fonctionnalités
+## Features
 
-- **Tableau de bord par cabinet** et liste des splitters les plus chargés.
-- **Pages cabinet et splitter** : jauge d'occupation, ports P1 à P8, carte des clients.
-- **Recherche et filtres** par cabinet, splitter, service et statut, export Excel du résultat.
-- **Clients à compléter** : ceux qui n'ont pas de cabinet ou de splitter exploitable.
-- **Import de l'export des abonnements** (Excel) : les noms de cabinets et de splitters sont unifiés et les coordonnées sont lues dans plusieurs formats. Les positions aberrantes sont signalées.
-- **Carte du réseau FTTH**, avec recherche d'un élément ou d'un lieu.
-- **Historique** de chaque modification : qui, quand, valeur avant et après.
-- **Comptes** administrateur ou lecture seule.
+- **Dashboard by cabinet** and a list of the most loaded splitters.
+- **Cabinet and splitter pages**: occupancy gauge, ports P1 to P8, customer map.
+- **Search and filters** by cabinet, splitter, service and status, with Excel export of the results.
+- **Customers to complete**: those without a usable cabinet or splitter.
+- **Import of the subscription export** (Excel): cabinet and splitter names are standardized and coordinates are read in several formats. Outlier locations are flagged.
+- **FTTH network map**, with search for a network element or a place.
+- **History** of every change: who, when, value before and after.
+- **Accounts** with administrator or read-only access.
 
 ## Technologies
 
-Python (Flask, Jinja), SQLite, Leaflet pour les cartes, openpyxl pour l'import et l'export Excel.
+Python (Flask, Jinja), SQLite, Leaflet for maps, openpyxl for Excel import and export.
